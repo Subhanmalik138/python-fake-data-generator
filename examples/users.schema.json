@@ -1,0 +1,53 @@
+{
+  "fields": {
+    "age": {
+      "max": 65,
+      "min": 18,
+      "type": "int"
+    },
+    "city": {
+      "type": "city"
+    },
+    "country": {
+      "type": "country"
+    },
+    "email": {
+      "template": "{first_name}.{last_name}@example.com",
+      "type": "template"
+    },
+    "first_name": {
+      "type": "first_name"
+    },
+    "id": {
+      "type": "uuid"
+    },
+    "is_active": {
+      "p": 0.8,
+      "type": "bool"
+    },
+    "last_name": {
+      "type": "last_name"
+    },
+    "signup_date": {
+      "end": "2026-11-28",
+      "start": "2020-01-01",
+      "type": "date"
+    },
+    "tags": {
+      "item": {
+        "type": "pick",
+        "values": [
+          "admin",
+          "user",
+          "guest"
+        ]
+      },
+      "max": 3,
+      "min": 1,
+      "type": "list"
+    },
+    "username": {
+      "type": "username"
+    }
+  }
+}

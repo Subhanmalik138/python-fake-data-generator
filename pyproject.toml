@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fakerlite"
+version = "1.0.0"
+description = "Seeded fake-data generator CLI: schema-driven synthetic datasets in JSON, JSONL and CSV"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Subhan Malik" }]
+
+[project.scripts]
+fakerlite = "fakerlite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

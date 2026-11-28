@@ -1,0 +1,67 @@
+{
+  "fields": {
+    "customer": {
+      "fields": {
+        "address": {
+          "type": "address"
+        },
+        "email": {
+          "type": "email"
+        },
+        "name": {
+          "type": "name"
+        }
+      },
+      "type": "object"
+    },
+    "items": {
+      "item": {
+        "fields": {
+          "name": {
+            "type": "word"
+          },
+          "price": {
+            "max": 250.0,
+            "min": 1.5,
+            "round": 2,
+            "type": "float"
+          },
+          "quantity": {
+            "max": 5,
+            "min": 1,
+            "type": "int"
+          },
+          "sku": {
+            "length": 6,
+            "type": "hex"
+          }
+        },
+        "type": "object"
+      },
+      "max": 4,
+      "min": 1,
+      "type": "list"
+    },
+    "notes": {
+      "type": "sentence"
+    },
+    "order_id": {
+      "type": "uuid"
+    },
+    "placed_at": {
+      "end": "2026-11-28T23:59:59",
+      "start": "2025-01-01T00:00:00",
+      "type": "datetime"
+    },
+    "status": {
+      "type": "pick",
+      "values": [
+        "pending",
+        "paid",
+        "shipped",
+        "delivered",
+        "cancelled"
+      ]
+    }
+  }
+}
